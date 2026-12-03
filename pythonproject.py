@@ -5,7 +5,7 @@ import math
 # Each function is specific and unique to the task attached to it
 # I've also added a list for the specific class subject the student will be adding to the tracker
 
-class_subject = ["meth", "history", "science", "english",]
+class_subject = ["math", "history", "science", "english",]
 
 def choose_class_subject():
     
